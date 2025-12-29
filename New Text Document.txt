@@ -1,1 +1,2 @@
-Hello this is our new app
+Hello this is our new app.
+Adding second line.
